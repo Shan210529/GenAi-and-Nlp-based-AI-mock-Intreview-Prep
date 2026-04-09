@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scikit-learn
+sentence-transformers
+openai
+pydantic
+numpy
+python-dotenv
